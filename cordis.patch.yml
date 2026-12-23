@@ -1,0 +1,3 @@
+- insert:
+    - id: fresh-session
+      name: '@local/dsh-fresh-session'

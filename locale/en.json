@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Fresh session on load",
+    "description": "Start each full page load of the web UI on the new-session home instead of reopening the conversation you last viewed. It clears only the browser's remembered current-session pointer; session history, files, and the sidebar stay intact, so earlier conversations remain available. A running session keeps running. Turn the plugin off to return to DSH's usual remember-last-session behavior; reload the page after enabling or disabling it."
+  }
+}
